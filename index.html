@@ -1,0 +1,3289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎄 Merry Christmas, Adebiyi Oluwajuwuralo Rhoda Aduragbemi! 🎄</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600;700&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --christmas-green: #0A7C36;
+            --light-green: #2E8B57;
+            --mint-green: #F0F8F0;
+            --white: #FFFFFF;
+            --gold: #D4AF37;
+            --dark-green: #004225;
+            --red: #B22222;
+            --shadow: 0 10px 40px rgba(10, 124, 54, 0.15);
+            --radius: 25px;
+            --transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffffff 0%, #f8fff8 50%, #f0f8f0 100%);
+            color: #2d2d2d;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Snow Animation */
+        .snow-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .snowflake {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            filter: blur(1px);
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+
+        /* Hamburger Menu */
+        .hamburger-menu {
+            display: none;
+            position: fixed;
+            top: 25px;
+            left: 25px;
+            z-index: 1002;
+            background: linear-gradient(135deg, var(--christmas-green), var(--light-green));
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+            box-shadow: 0 8px 25px rgba(10, 124, 54, 0.3);
+            transition: var(--transition);
+        }
+
+        .hamburger-menu:hover {
+            transform: scale(1.1);
+        }
+
+        .hamburger-line {
+            width: 30px;
+            height: 3px;
+            background: white;
+            border-radius: 3px;
+            transition: var(--transition);
+        }
+
+        .hamburger-menu.active .hamburger-line:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 6px);
+        }
+
+        .hamburger-menu.active .hamburger-line:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger-menu.active .hamburger-line:nth-child(3) {
+            transform: rotate(-45deg) translate(8px, -8px);
+        }
+
+        /* Mobile Navigation Menu */
+        .mobile-nav {
+            position: fixed;
+            top: 0;
+            left: -100%;
+            width: 300px;
+            height: 100vh;
+            background: linear-gradient(135deg, var(--dark-green), var(--christmas-green));
+            z-index: 1001;
+            padding: 100px 30px 40px;
+            transition: var(--transition);
+            box-shadow: 5px 0 30px rgba(0, 0, 0, 0.2);
+            overflow-y: auto;
+        }
+
+        .mobile-nav.active {
+            left: 0;
+        }
+
+        .mobile-nav-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 18px 25px;
+            color: white;
+            text-decoration: none;
+            border-radius: 15px;
+            margin-bottom: 10px;
+            transition: var(--transition);
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid transparent;
+        }
+
+        .mobile-nav-item:hover,
+        .mobile-nav-item.active {
+            background: rgba(255, 255, 255, 0.2);
+            border-color: var(--gold);
+            transform: translateX(10px);
+        }
+
+        .mobile-nav-item i {
+            font-size: 1.3rem;
+            width: 30px;
+            text-align: center;
+        }
+
+        /* Music Controls */
+        .music-controls {
+            position: fixed;
+            top: 30px;
+            right: 30px;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.98);
+            padding: 18px 25px;
+            border-radius: 60px;
+            box-shadow: var(--shadow);
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(10, 124, 54, 0.1);
+            animation: slideIn 0.8s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(100px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .music-btn {
+            background: linear-gradient(135deg, var(--christmas-green), var(--light-green));
+            color: white;
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(10, 124, 54, 0.3);
+        }
+
+        .music-btn:hover {
+            transform: scale(1.1) rotate(15deg);
+            box-shadow: 0 8px 20px rgba(10, 124, 54, 0.4);
+        }
+
+        .volume-slider-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .volume-slider {
+            width: 120px;
+            height: 6px;
+            -webkit-appearance: none;
+            background: linear-gradient(to right, var(--mint-green), var(--christmas-green));
+            border-radius: 3px;
+            outline: none;
+        }
+
+        .volume-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 22px;
+            height: 22px;
+            background: var(--gold);
+            border-radius: 50%;
+            cursor: pointer;
+            border: 3px solid white;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+            transition: var(--transition);
+        }
+
+        .volume-slider::-webkit-slider-thumb:hover {
+            background: #FFD700;
+            transform: scale(1.2);
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, var(--christmas-green), var(--dark-green));
+            color: white;
+            padding: 4rem 5% 3rem;
+            text-align: center;
+            position: relative;
+            z-index: 100;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='20' viewBox='0 0 100 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M21.184 20c.357-.13.72-.264 1.088-.402l1.768-.661C33.64 15.347 39.647 14 50 14c10.271 0 15.362 1.222 24.629 4.928.955.383 1.869.74 2.75 1.072h6.225c-2.51-.73-5.139-1.691-8.233-2.928C65.888 13.278 60.562 12 50 12c-10.626 0-16.855 1.397-26.66 5.063l-1.767.662c-2.475.923-4.66 1.674-6.724 2.275h6.335zm0-20C13.258 2.892 8.077 4 0 4V2c5.744 0 9.951-.574 14.85-2h6.334zM77.38 0C85.239 2.966 90.502 4 100 4V2c-6.842 0-11.386-.542-16.396-2h-6.225zM0 14c8.44 0 13.718-1.21 22.272-4.402l1.768-.661C33.64 5.347 39.647 4 50 4c10.271 0 15.362 1.222 24.629 4.928C84.112 12.722 89.438 14 100 14v-2c-10.271 0-15.362-1.222-24.629-4.928C65.888 3.278 60.562 2 50 2 39.374 2 33.145 3.397 23.34 7.063l-1.767.662C13.223 10.84 8.163 12 0 12v2z' fill='%23004d26' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        .header h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.3);
+            position: relative;
+            z-index: 2;
+        }
+
+        .header p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+
+        /* Desktop Navigation */
+        .nav-bar {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1.8rem 5%;
+            backdrop-filter: blur(15px);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
+            border-bottom: 2px solid rgba(10, 124, 54, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-item {
+            background: none;
+            border: none;
+            padding: 15px 32px;
+            font-size: 1.15rem;
+            color: var(--dark-green);
+            cursor: pointer;
+            border-radius: 50px;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 500;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: 0.5s;
+        }
+
+        .nav-item:hover::before {
+            left: 100%;
+        }
+
+        .nav-item:hover {
+            background: var(--mint-green);
+            color: var(--christmas-green);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(10, 124, 54, 0.15);
+        }
+
+        .nav-item.active {
+            background: linear-gradient(135deg, var(--christmas-green), var(--light-green));
+            color: white;
+            box-shadow: 0 8px 25px rgba(10, 124, 54, 0.3);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 5%;
+        }
+
+        .content-section {
+            display: none;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(240, 248, 240, 0.95));
+            border-radius: var(--radius);
+            padding: 4rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+            margin-bottom: 3rem;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid rgba(10, 124, 54, 0.1);
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, 
+                var(--christmas-green), 
+                var(--gold), 
+                var(--red), 
+                var(--gold), 
+                var(--christmas-green)
+            );
+            border-radius: var(--radius) var(--radius) 0 0;
+        }
+
+        .welcome-message h2 {
+            color: var(--dark-green);
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+            font-family: 'Crimson Text', serif;
+            font-weight: 600;
+        }
+
+        .welcome-message p {
+            font-size: 1.25rem;
+            color: #555;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto 2.5rem;
+        }
+
+        .start-btn {
+            background: linear-gradient(135deg, var(--christmas-green), var(--light-green));
+            color: white;
+            border: none;
+            padding: 20px 50px;
+            font-size: 1.3rem;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 18px;
+            font-weight: 600;
+            box-shadow: 0 10px 30px rgba(10, 124, 54, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .start-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .start-btn:hover::before {
+            left: 100%;
+        }
+
+        .start-btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(10, 124, 54, 0.4);
+        }
+
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+            margin: 4rem 0;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 2.8rem;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            border-color: var(--christmas-green);
+            box-shadow: 0 25px 50px rgba(10, 124, 54, 0.2);
+        }
+
+        .feature-icon {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, var(--mint-green), white);
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 2rem;
+            font-size: 3rem;
+            color: var(--christmas-green);
+            box-shadow: 0 10px 25px rgba(10, 124, 54, 0.15);
+        }
+
+        .feature-card h3 {
+            color: var(--dark-green);
+            font-size: 1.6rem;
+            margin-bottom: 1.2rem;
+            font-family: 'Crimson Text', serif;
+        }
+
+        .feature-card p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        /* Gifts Section */
+        .gifts-section {
+            background: white;
+            border-radius: var(--radius);
+            padding: 4rem;
+            box-shadow: var(--shadow);
+            margin-bottom: 3rem;
+            border: 2px solid rgba(10, 124, 54, 0.1);
+        }
+
+        .section-title {
+            color: var(--dark-green);
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+            padding-bottom: 1.5rem;
+            font-family: 'Crimson Text', serif;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--christmas-green), var(--gold), var(--christmas-green));
+            border-radius: 2px;
+        }
+
+        .gifts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            margin: 3rem 0;
+        }
+
+        .gift-card {
+            background: white;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+            border: 2px solid transparent;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .gift-card:hover:not(.locked) {
+            transform: translateY(-20px) scale(1.03);
+            border-color: var(--christmas-green);
+            box-shadow: 0 25px 50px rgba(10, 124, 54, 0.25);
+        }
+
+        .gift-card.locked {
+            opacity: 0.5;
+            cursor: not-allowed;
+            filter: grayscale(30%);
+        }
+
+        .gift-header {
+            height: 200px;
+            background: linear-gradient(135deg, var(--christmas-green), var(--dark-green));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gift-header::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.1) 50%, transparent 70%);
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        .gift-header i {
+            font-size: 5rem;
+            color: white;
+            z-index: 2;
+            filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.3));
+        }
+
+        .gift-label {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--gold);
+            color: var(--dark-green);
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            z-index: 2;
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .gift-body {
+            padding: 2.5rem;
+        }
+
+        .gift-title {
+            color: var(--dark-green);
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            font-family: 'Crimson Text', serif;
+        }
+
+        .gift-description {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+
+        .open-gift-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, var(--christmas-green), var(--light-green));
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            box-shadow: 0 8px 25px rgba(10, 124, 54, 0.3);
+        }
+
+        .open-gift-btn:hover:not(:disabled) {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(10, 124, 54, 0.4);
+        }
+
+        .open-gift-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            box-shadow: none;
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, var(--dark-green), #002814);
+            color: white;
+            padding: 5rem 5%;
+            text-align: center;
+            margin-top: 5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, 
+                var(--christmas-green), 
+                var(--gold), 
+                var(--red), 
+                var(--gold), 
+                var(--christmas-green)
+            );
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .footer h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .footer p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+
+        /* Christmas Carols Section */
+        .carols-section {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            margin: 30px 0;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .carols-section h3 {
+            color: var(--gold);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+            font-family: 'Crimson Text', serif;
+        }
+
+        .carols-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .carol-item {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid transparent;
+        }
+
+        .carol-item:hover {
+            background: rgba(255, 255, 255, 0.25);
+            border-color: var(--gold);
+            transform: translateY(-5px);
+        }
+
+        .carol-item i {
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .nigerian-greetings {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+
+        .greeting {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-size: 1rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: var(--transition);
+        }
+
+        .greeting:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-3px);
+        }
+
+        .closing-btn {
+            background: linear-gradient(135deg, var(--gold), #FFD700);
+            color: var(--dark-green);
+            border: none;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 2rem;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        }
+
+        .closing-btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.6);
+        }
+
+        /* Modals */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-content {
+            background: white;
+            padding: 3rem;
+            border-radius: var(--radius);
+            max-width: 600px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            animation: slideUp 0.4s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--red);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .close-modal:hover {
+            transform: rotate(90deg) scale(1.1);
+        }
+
+        /* AI Status */
+        .ai-status {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 15px 25px;
+            border-radius: 50px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(10, 124, 54, 0.1);
+            animation: slideIn 0.8s ease-out 0.5s both;
+        }
+
+        .ai-status i {
+            font-size: 1.5rem;
+            color: var(--christmas-green);
+        }
+
+        .ai-status-text {
+            font-weight: 500;
+            color: var(--dark-green);
+        }
+
+        /* ============ NEW ENHANCEMENTS STYLES ============ */
+
+        /* Christmas Countdown Timer */
+        .countdown-timer {
+            background: linear-gradient(135deg, var(--dark-green), var(--christmas-green));
+            color: white;
+            padding: 2rem;
+            border-radius: var(--radius);
+            text-align: center;
+            margin: 2rem 0;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .countdown-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--gold);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .countdown-display {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .countdown-item {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem;
+            border-radius: 15px;
+            min-width: 120px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .countdown-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--gold);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+        }
+
+        .countdown-label {
+            font-size: 1rem;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Virtual Christmas Tree */
+        .christmas-tree-container {
+            background: white;
+            border-radius: var(--radius);
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .tree-canvas {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(180deg, #1a3c27 0%, #0f2919 100%);
+            border-radius: 15px;
+            margin: 1rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .tree-controls {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+
+        .tree-btn {
+            background: linear-gradient(135deg, var(--christmas-green), var(--light-green));
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 500;
+        }
+
+        .tree-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(10, 124, 54, 0.3);
+        }
+
+        /* Christmas Weather */
+        .weather-widget {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: var(--radius);
+            padding: 2rem;
+            margin: 2rem 0;
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        .weather-icon {
+            font-size: 4rem;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+        }
+
+        .weather-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .weather-details {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .weather-detail {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.8rem 1.2rem;
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+        }
+
+        /* Advent Calendar */
+        .advent-calendar {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .advent-day {
+            aspect-ratio: 1;
+            background: linear-gradient(135deg, var(--christmas-green), var(--dark-green));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .advent-day:hover {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 10px 20px rgba(10, 124, 54, 0.3);
+        }
+
+        .advent-day.opened {
+            background: linear-gradient(135deg, var(--gold), #FFD700);
+            color: var(--dark-green);
+        }
+
+        .advent-day.opened::after {
+            content: '🎁';
+            position: absolute;
+            font-size: 1.2rem;
+        }
+
+        /* Christmas Recipe */
+        .recipe-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: var(--shadow);
+        }
+
+        .recipe-header {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .recipe-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--christmas-green), var(--light-green));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2.5rem;
+        }
+
+        .recipe-ingredients {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .ingredient {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            background: var(--mint-green);
+            border-radius: 8px;
+        }
+
+        /* AI Chat Assistant */
+        .ai-chat-container {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            width: 350px;
+            height: 500px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            z-index: 1000;
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            border: 3px solid var(--christmas-green);
+        }
+
+        .ai-chat-header {
+            background: linear-gradient(135deg, var(--christmas-green), var(--dark-green));
+            color: white;
+            padding: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .ai-chat-messages {
+            flex: 1;
+            padding: 1.5rem;
+            overflow-y: auto;
+            background: var(--mint-green);
+        }
+
+        .chat-message {
+            margin-bottom: 1rem;
+            max-width: 80%;
+        }
+
+        .message-ai {
+            background: white;
+            padding: 12px 18px;
+            border-radius: 18px 18px 18px 4px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .message-user {
+            background: var(--christmas-green);
+            color: white;
+            padding: 12px 18px;
+            border-radius: 18px 18px 4px 18px;
+            margin-left: auto;
+            box-shadow: 0 4px 12px rgba(10, 124, 54, 0.2);
+        }
+
+        .ai-chat-input {
+            padding: 1rem;
+            background: white;
+            display: flex;
+            gap: 10px;
+            border-top: 2px solid var(--mint-green);
+        }
+
+        .ai-chat-input input {
+            flex: 1;
+            padding: 12px 20px;
+            border: 2px solid var(--mint-green);
+            border-radius: 50px;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        .ai-chat-input input:focus {
+            border-color: var(--christmas-green);
+        }
+
+        .chat-toggle {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--christmas-green), var(--light-green));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(10, 124, 54, 0.4);
+            z-index: 1001;
+            transition: var(--transition);
+        }
+
+        .chat-toggle:hover {
+            transform: scale(1.1) rotate(15deg);
+        }
+
+        /* Christmas Photo Booth */
+        .photo-booth {
+            background: white;
+            border-radius: var(--radius);
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .photo-frame {
+            width: 300px;
+            height: 400px;
+            background: linear-gradient(135deg, #f5f5f5, #e0e0e0);
+            border: 15px solid var(--gold);
+            border-radius: 10px;
+            margin: 1rem auto;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .photo-controls {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        /* Christmas Market */
+        .market-stalls {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .market-stall {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .market-stall:hover {
+            transform: translateY(-10px);
+        }
+
+        .stall-header {
+            height: 120px;
+            background: linear-gradient(135deg, var(--christmas-green), var(--dark-green));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+        }
+
+        .stall-body {
+            padding: 1.5rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .header h1 {
+                font-size: 3.2rem;
+            }
+            
+            .features-grid,
+            .gifts-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .modal-content {
+                width: 95%;
+                padding: 2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.5rem;
+            }
+            
+            .header p {
+                font-size: 1.1rem;
+            }
+            
+            /* Hide desktop navigation on mobile */
+            .nav-bar {
+                display: none;
+            }
+            
+            /* Show hamburger menu on mobile */
+            .hamburger-menu {
+                display: flex;
+            }
+            
+            /* Adjust music controls for mobile */
+            .music-controls {
+                top: 100px;
+                right: 20px;
+                padding: 15px;
+                gap: 10px;
+            }
+            
+            .volume-slider {
+                width: 80px;
+            }
+            
+            .hero-section,
+            .gifts-section {
+                padding: 2rem;
+            }
+            
+            .ai-status {
+                left: 50%;
+                transform: translateX(-50%);
+                bottom: 20px;
+                width: calc(100% - 40px);
+                justify-content: center;
+            }
+            
+            .carols-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            /* New Features Responsive */
+            .ai-chat-container {
+                width: calc(100% - 40px);
+                height: 400px;
+                right: 20px;
+                bottom: 80px;
+            }
+            
+            .countdown-item {
+                min-width: 80px;
+                padding: 1rem;
+            }
+            
+            .countdown-number {
+                font-size: 2rem;
+            }
+            
+            .weather-widget {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .music-controls {
+                flex-direction: column;
+                width: auto;
+                height: auto;
+                border-radius: 25px;
+                top: 20px;
+                right: 20px;
+            }
+            
+            .mobile-nav {
+                width: 100%;
+            }
+            
+            .gifts-grid {
+                gap: 1.5rem;
+            }
+            
+            .carols-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            /* New Features Responsive */
+            .advent-calendar {
+                grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+            }
+            
+            .tree-controls, .photo-controls {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .tree-btn, .photo-btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Snow Effect -->
+    <div class="snow-container" id="snowContainer"></div>
+
+    <!-- Hamburger Menu (Mobile Only) -->
+    <div class="hamburger-menu" id="hamburgerMenu">
+        <div class="hamburger-line"></div>
+        <div class="hamburger-line"></div>
+        <div class="hamburger-line"></div>
+    </div>
+
+    <!-- Mobile Navigation Menu -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#" class="mobile-nav-item active" data-section="home">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="#" class="mobile-nav-item" data-section="gifts">
+            <i class="fas fa-gift"></i>
+            <span>Christmas Gifts</span>
+        </a>
+        <a href="#" class="mobile-nav-item" data-section="games">
+            <i class="fas fa-gamepad"></i>
+            <span>Festive Games</span>
+        </a>
+        <a href="#" class="mobile-nav-item" data-section="stories">
+            <i class="fas fa-book-open"></i>
+            <span>Christmas Stories</span>
+        </a>
+        <a href="#" class="mobile-nav-item" data-section="features">
+            <i class="fas fa-sparkles"></i>
+            <span>Experience Hub</span>
+        </a>
+        <a href="#" class="mobile-nav-item" data-section="about">
+            <i class="fas fa-star"></i>
+            <span>About Christmas</span>
+        </a>
+        <div style="margin-top: 30px; padding: 20px; background: rgba(255, 255, 255, 0.1); border-radius: 15px;">
+            <h4 style="color: white; margin-bottom: 15px; font-size: 1.1rem;">🎵 Christmas Music</h4>
+            <button class="music-btn" id="mobilePlayBtn" style="width: 100%; border-radius: 10px; margin-bottom: 10px;">
+                <i class="fas fa-play"></i> Play Music
+            </button>
+            <button class="music-btn" id="mobilePauseBtn" style="width: 100%; border-radius: 10px; background: var(--gold);">
+                <i class="fas fa-pause"></i> Pause Music
+            </button>
+        </div>
+    </div>
+
+    <!-- Music Controls -->
+    <div class="music-controls" id="musicControls">
+        <button class="music-btn" id="playBtn" title="Play Music">
+            <i class="fas fa-play"></i>
+        </button>
+        <button class="music-btn" id="pauseBtn" title="Pause Music">
+            <i class="fas fa-pause"></i>
+        </button>
+        <div class="volume-slider-container">
+            <i class="fas fa-volume-up" style="color: var(--christmas-green);"></i>
+            <input type="range" class="volume-slider" id="volumeSlider" min="0" max="100" value="70" title="Volume">
+            <span id="volumeValue" style="font-weight: 600; color: var(--dark-green); min-width: 45px;">70%</span>
+        </div>
+        <div id="nowPlaying" style="font-size: 0.9rem; color: var(--dark-green); font-weight: 500;">
+            🎵 Silent Night
+        </div>
+    </div>
+
+    <!-- AI Chat Assistant -->
+    <div class="chat-toggle" id="chatToggle" onclick="toggleChat()">
+        <i class="fas fa-comment-dots"></i>
+    </div>
+
+    <div class="ai-chat-container" id="aiChatContainer">
+        <div class="ai-chat-header">
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <i class="fas fa-robot"></i>
+                <h4 style="margin: 0;">Christmas AI Assistant</h4>
+            </div>
+            <button class="close-modal" onclick="toggleChat()" style="background: transparent; border: none; font-size: 1.5rem; color: white;">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="ai-chat-messages" id="chatMessages">
+            <div class="chat-message message-ai">
+                Merry Christmas! I'm your AI assistant. How can I help you celebrate today?
+            </div>
+        </div>
+        <div class="ai-chat-input">
+            <input type="text" id="chatInput" placeholder="Ask me about Christmas..." onkeypress="handleChatInput(event)">
+            <button class="music-btn" onclick="sendChatMessage()">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- AI Status -->
+    <div class="ai-status" id="aiStatus">
+        <i class="fas fa-robot"></i>
+        <div class="ai-status-text" id="aiStatusText">AI Assistant Ready</div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>🎄 Merry Christmas 🎄</h1>
+        <p>An Elegant & Personalized Christmas Experience for Adebiyi Oluwajuwuralo Rhoda Aduragbemi</p>
+    </header>
+
+    <!-- Desktop Navigation (Hidden on Mobile) -->
+    <nav class="nav-bar">
+        <div class="nav-container">
+            <button class="nav-item active" data-section="home">
+                <i class="fas fa-home"></i> Home
+            </button>
+            <button class="nav-item" data-section="gifts">
+                <i class="fas fa-gift"></i> Christmas Gifts
+            </button>
+            <button class="nav-item" data-section="games">
+                <i class="fas fa-gamepad"></i> Festive Games
+            </button>
+            <button class="nav-item" data-section="stories">
+                <i class="fas fa-book-open"></i> Christmas Stories
+            </button>
+            <button class="nav-item" data-section="features">
+                <i class="fas fa-sparkles"></i> Experience Hub
+            </button>
+            <button class="nav-item" data-section="about">
+                <i class="fas fa-star"></i> About Christmas
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Home Section -->
+        <section id="home" class="content-section active">
+            <div class="hero-section">
+                <div class="welcome-message">
+                    <h2>Welcome to Your Personalized Christmas Celebration</h2>
+                    <p>Experience the magic of Christmas through an elegant AI-guided journey, filled with beautiful stories, interactive gifts, and festive games, specially crafted for you.</p>
+                    <button class="start-btn" id="startExperience">
+                        <i class="fas fa-magic"></i> Begin Your Christmas Journey
+                    </button>
+                </div>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Personal Assistant</h3>
+                    <p>Your AI guide will welcome you by name and create a personalized experience just for you.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gifts"></i>
+                    </div>
+                    <h3>Interactive Gifts</h3>
+                    <p>Choose from special Christmas gifts, each containing unique surprises and blessings.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Christmas Music</h3>
+                    <p>Enjoy beautiful Christmas carols with volume control that adjusts when AI speaks.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gifts Section -->
+        <section id="gifts" class="content-section">
+            <div class="gifts-section">
+                <h2 class="section-title">🎁 Select Your Christmas Gift</h2>
+                <p style="text-align: center; color: #666; font-size: 1.2rem; margin-bottom: 2rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+                    Choose one special gift to unwrap. Each contains a unique Christmas blessing, thoughtfully prepared just for you.
+                </p>
+                
+                <div class="gifts-grid">
+                    <!-- Gift 1 -->
+                    <div class="gift-card" data-gift="1">
+                        <div class="gift-header">
+                            <i class="fas fa-star"></i>
+                            <div class="gift-label">Most Popular</div>
+                        </div>
+                        <div class="gift-body">
+                            <h3 class="gift-title">Gift of Blessings</h3>
+                            <p class="gift-description">Receive a collection of personalized Christmas blessings and words of encouragement.</p>
+                            <button class="open-gift-btn" data-gift="1">
+                                <i class="fas fa-box-open"></i> Unwrap This Gift
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Gift 2 -->
+                    <div class="gift-card" data-gift="2">
+                        <div class="gift-header">
+                            <i class="fas fa-book-bible"></i>
+                            <div class="gift-label">Scriptural</div>
+                        </div>
+                        <div class="gift-body">
+                            <h3 class="gift-title">Gift of Scripture</h3>
+                            <p class="gift-description">Discover meaningful Bible verses about Christmas with thoughtful reflections.</p>
+                            <button class="open-gift-btn" data-gift="2">
+                                <i class="fas fa-box-open"></i> Unwrap This Gift
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Gift 3 -->
+                    <div class="gift-card" data-gift="3">
+                        <div class="gift-header">
+                            <i class="fas fa-gamepad"></i>
+                            <div class="gift-label">Interactive</div>
+                        </div>
+                        <div class="gift-body">
+                            <h3 class="gift-title">Gift of Joy</h3>
+                            <p class="gift-description">Unlock a special Christmas game experience with elegant animations.</p>
+                            <button class="open-gift-btn" data-gift="3">
+                                <i class="fas fa-box-open"></i> Unwrap This Gift
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Games Section -->
+        <section id="games" class="content-section">
+            <div class="gifts-section">
+                <h2 class="section-title">🎮 Christmas Games</h2>
+                <p style="text-align: center; color: #666; font-size: 1.2rem; margin-bottom: 2rem;">
+                    Enjoy these elegantly designed Christmas games!
+                </p>
+                
+                <div class="gifts-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <h3>Christmas Quiz</h3>
+                        <p>Test your knowledge of Christmas traditions and Bible stories with this elegant quiz.</p>
+                        <button class="open-gift-btn" onclick="startGame('quiz')">
+                            <i class="fas fa-play"></i> Play Quiz
+                        </button>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Memory Match</h3>
+                        <p>Match beautiful Christmas symbols in this visually pleasing memory challenge.</p>
+                        <button class="open-gift-btn" onclick="startGame('memory')">
+                            <i class="fas fa-play"></i> Play Game
+                        </button>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-puzzle-piece"></i>
+                        </div>
+                        <h3>Christmas Puzzle</h3>
+                        <p>Arrange the pieces to reveal a beautiful Christmas scene with smooth interactions.</p>
+                        <button class="open-gift-btn" onclick="startGame('puzzle')">
+                            <i class="fas fa-play"></i> Solve Puzzle
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stories Section -->
+        <section id="stories" class="content-section">
+            <div class="gifts-section">
+                <h2 class="section-title">📖 Christmas Stories</h2>
+                <p style="text-align: center; color: #666; font-size: 1.2rem; margin-bottom: 2rem;">
+                    Listen to the timeless Christmas story, beautifully narrated.
+                </p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-baby"></i>
+                        </div>
+                        <h3>The Birth of Jesus</h3>
+                        <p>The story of Jesus' birth in Bethlehem, told with thoughtful reflection and elegant narration.</p>
+                        <button class="open-gift-btn" onclick="playStory('nativity')">
+                            <i class="fas fa-headphones"></i> Listen to Story
+                        </button>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Angels & Shepherds</h3>
+                        <p>The story of humble shepherds receiving the angelic announcement and their journey.</p>
+                        <button class="open-gift-btn" onclick="playStory('shepherds')">
+                            <i class="fas fa-headphones"></i> Listen to Story
+                        </button>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3>The Wise Men</h3>
+                        <p>The journey of the Magi following the star to find and worship the newborn King.</p>
+                        <button class="open-gift-btn" onclick="playStory('wisemen')">
+                            <i class="fas fa-headphones"></i> Listen to Story
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section (New) -->
+        <section id="features" class="content-section">
+            <div class="gifts-section">
+                <h2 class="section-title">🌟 Christmas Experience Hub</h2>
+                
+                <!-- Christmas Countdown -->
+                <div class="countdown-timer">
+                    <h3 class="countdown-title">Countdown to Christmas!</h3>
+                    <div class="countdown-display">
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="days">00</div>
+                            <div class="countdown-label">Days</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="hours">00</div>
+                            <div class="countdown-label">Hours</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="minutes">00</div>
+                            <div class="countdown-label">Minutes</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="seconds">00</div>
+                            <div class="countdown-label">Seconds</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Virtual Christmas Tree -->
+                <div class="christmas-tree-container">
+                    <h3>🎄 Decorate Your Virtual Christmas Tree</h3>
+                    <div class="tree-canvas" id="treeCanvas">
+                        <canvas id="treeDrawing"></canvas>
+                    </div>
+                    <div class="tree-controls">
+                        <button class="tree-btn" onclick="addOrnament('ball')">
+                            <i class="fas fa-circle"></i> Add Ball Ornament
+                        </button>
+                        <button class="tree-btn" onclick="addOrnament('star')">
+                            <i class="fas fa-star"></i> Add Star
+                        </button>
+                        <button class="tree-btn" onclick="addOrnament('light')">
+                            <i class="fas fa-lightbulb"></i> Add Light
+                        </button>
+                        <button class="tree-btn" onclick="clearTree()">
+                            <i class="fas fa-trash"></i> Clear Tree
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Christmas Weather Widget -->
+                <div class="weather-widget" id="weatherWidget">
+                    <div class="weather-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <div class="weather-info">
+                        <h3>Christmas Weather</h3>
+                        <p id="weatherDescription">Snowy & Magical</p>
+                        <div class="weather-details">
+                            <div class="weather-detail">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span id="temperature">-2°C</span>
+                            </div>
+                            <div class="weather-detail">
+                                <i class="fas fa-wind"></i>
+                                <span id="windSpeed">12 km/h</span>
+                            </div>
+                            <div class="weather-detail">
+                                <i class="fas fa-cloud-snow"></i>
+                                <span id="snowChance">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advent Calendar -->
+                <div class="gifts-section">
+                    <h3 class="section-title">📅 Christmas Advent Calendar</h3>
+                    <p style="text-align: center; color: #666; margin-bottom: 2rem;">
+                        Click on each day to reveal a special Christmas surprise!
+                    </p>
+                    <div class="advent-calendar" id="adventCalendar">
+                        <!-- Days 1-24 will be generated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Christmas Recipe -->
+                <div class="recipe-card">
+                    <div class="recipe-header">
+                        <div class="recipe-icon">
+                            <i class="fas fa-cookie-bite"></i>
+                        </div>
+                        <div>
+                            <h3>🎄 Christmas Gingerbread Cookies</h3>
+                            <p>A festive recipe to try this Christmas season</p>
+                        </div>
+                    </div>
+                    <div class="recipe-ingredients">
+                        <div class="ingredient">
+                            <i class="fas fa-check-circle" style="color: var(--christmas-green);"></i>
+                            <span>3 cups all-purpose flour</span>
+                        </div>
+                        <div class="ingredient">
+                            <i class="fas fa-check-circle" style="color: var(--christmas-green);"></i>
+                            <span>2 tsp ground ginger</span>
+                        </div>
+                        <div class="ingredient">
+                            <i class="fas fa-check-circle" style="color: var(--christmas-green);"></i>
+                            <span>1 tsp ground cinnamon</span>
+                        </div>
+                        <div class="ingredient">
+                            <i class="fas fa-check-circle" style="color: var(--christmas-green);"></i>
+                            <span>¾ cup brown sugar</span>
+                        </div>
+                        <div class="ingredient">
+                            <i class="fas fa-check-circle" style="color: var(--christmas-green);"></i>
+                            <span>¾ cup unsalted butter</span>
+                        </div>
+                        <div class="ingredient">
+                            <i class="fas fa-check-circle" style="color: var(--christmas-green);"></i>
+                            <span>½ cup molasses</span>
+                        </div>
+                    </div>
+                    <button class="start-btn" onclick="speakAI('Let me guide you through making Christmas gingerbread cookies. First, mix the dry ingredients...')">
+                        <i class="fas fa-utensils"></i> Hear Cooking Instructions
+                    </button>
+                </div>
+
+                <!-- Virtual Christmas Market -->
+                <div class="gifts-section">
+                    <h3 class="section-title">🛍️ Christmas Market</h3>
+                    <div class="market-stalls">
+                        <div class="market-stall">
+                            <div class="stall-header">
+                                <i class="fas fa-mug-hot"></i>
+                            </div>
+                            <div class="stall-body">
+                                <h4>Hot Cocoa Stand</h4>
+                                <p>Virtual hot chocolate with marshmallows</p>
+                                <button class="tree-btn" onclick="orderItem('Hot Cocoa')">
+                                    <i class="fas fa-shopping-cart"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        <div class="market-stall">
+                            <div class="stall-header">
+                                <i class="fas fa-candy-cane"></i>
+                            </div>
+                            <div class="stall-body">
+                                <h4>Candy Shop</h4>
+                                <p>Festive sweets and treats</p>
+                                <button class="tree-btn" onclick="orderItem('Candy Cane')">
+                                    <i class="fas fa-shopping-cart"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                        <div class="market-stall">
+                            <div class="stall-header">
+                                <i class="fas fa-gift"></i>
+                            </div>
+                            <div class="stall-body">
+                                <h4>Gift Wrapping</h4>
+                                <p>Beautiful gift wrapping service</p>
+                                <button class="tree-btn" onclick="orderItem('Gift Wrapping')">
+                                    <i class="fas fa-shopping-cart"></i> Order Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Christmas Photo Booth -->
+                <div class="photo-booth">
+                    <h3>📸 Christmas Photo Booth</h3>
+                    <div class="photo-frame" id="photoFrame">
+                        <img id="christmasPhoto" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjQwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjBmOGYwIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzBBN0MzNiI+U3R5bGUgWW91ciBDaHJpc3RtYXMgUGhvdG8hPC90ZXh0Pjwvc3ZnPg==" alt="Christmas Photo">
+                    </div>
+                    <div class="photo-controls">
+                        <button class="tree-btn" onclick="changePhoto('snowman')">
+                            <i class="fas fa-snowman"></i> Snowman Frame
+                        </button>
+                        <button class="tree-btn" onclick="changePhoto('santa')">
+                            <i class="fas fa-santa"></i> Santa Frame
+                        </button>
+                        <button class="tree-btn" onclick="changePhoto('reindeer')">
+                            <i class="fas fa-horse-head"></i> Reindeer Frame
+                        </button>
+                        <button class="tree-btn" onclick="takePhoto()">
+                            <i class="fas fa-camera"></i> Take Photo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="content-section">
+            <div class="gifts-section">
+                <h2 class="section-title">🌟 About This Christmas Experience</h2>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>The Meaning of Christmas</h3>
+                        <p>Christmas celebrates the birth of Jesus Christ - a story of hope, love, and divine grace.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3>Christmas Carols</h3>
+                        <p>Featuring beautiful renditions of Silent Night, O Holy Night, Joy to the World, and other hymns.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Technical Features</h3>
+                        <p>Built with modern web technologies, featuring AI voice synthesis and elegant animations.</p>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 4rem; padding: 3rem; background: linear-gradient(135deg, rgba(240, 248, 240, 0.8), rgba(255, 255, 255, 0.9)); border-radius: var(--radius);">
+                    <h3 style="color: var(--dark-green); font-size: 2rem; margin-bottom: 1.5rem; font-family: 'Crimson Text', serif;">Merry Christmas!</h3>
+                    <p style="color: #666; font-size: 1.2rem; margin-bottom: 2rem; line-height: 1.8;">
+                        May this Christmas fill your heart with peace, your home with warmth, and your life with the love that came down on that holy night.
+                    </p>
+                    <button class="closing-btn" id="closingMessageBtn">
+                        <i class="fas fa-star"></i> Hear Your Closing Message
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer with Christmas Carols -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>Merry Christmas!</h2>
+            <p>A personalized and elegant Christmas experience crafted especially for Adebiyi Oluwajuwuralo Rhoda Aduragbemi</p>
+            
+            <!-- Christmas Carols Section -->
+            <div class="carols-section">
+                <h3>🎵 Featured Christmas Carols 🎵</h3>
+                <div class="carols-grid">
+                    <div class="carol-item">
+                        <i class="fas fa-music"></i>
+                        <div>Silent Night</div>
+                    </div>
+                    <div class="carol-item">
+                        <i class="fas fa-music"></i>
+                        <div>O Holy Night</div>
+                    </div>
+                    <div class="carol-item">
+                        <i class="fas fa-music"></i>
+                        <div>Joy to the World</div>
+                    </div>
+                    <div class="carol-item">
+                        <i class="fas fa-music"></i>
+                        <div>We Wish You a Merry Christmas</div>
+                    </div>
+                    <div class="carol-item">
+                        <i class="fas fa-music"></i>
+                        <div>Hark! The Herald Angels Sing</div>
+                    </div>
+                    <div class="carol-item">
+                        <i class="fas fa-music"></i>
+                        <div>Away in a Manger</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="nigerian-greetings">
+                <span class="greeting">E ku odun keresimesi! (Yoruba)</span>
+                <span class="greeting">E keresimesi ọma! (Igbo)</span>
+                <span class="greeting">Barka da Kirsimeti! (Hausa)</span>
+            </div>
+            
+            <p style="margin-top: 2rem; opacity: 0.8; font-size: 1.1rem;">
+                <i class="fas fa-heart" style="color: #FF6B6B; margin-right: 10px;"></i>
+                May the joy and peace of this Christmas season remain with you throughout the coming year
+            </p>
+        </div>
+    </footer>
+
+    <!-- Gift Modal -->
+    <div class="modal" id="giftModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeGiftModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="giftModalContent"></div>
+        </div>
+    </div>
+
+    <!-- Game Modal -->
+    <div class="modal" id="gameModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeGameModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="gameModalContent"></div>
+        </div>
+    </div>
+
+    <!-- Audio Elements for Christmas Music -->
+    <!-- Using Base64 encoded short Christmas music to ensure it works -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="https://assets.mixkit.co/music/preview/mixkit-silent-night-237.mp3" type="audio/mpeg">
+    </audio>
+    
+    <audio id="backupMusic" loop preload="auto">
+        <source src="https://assets.mixkit.co/music/preview/mixkit-christmas-is-here-232.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        // ============ APPLICATION STATE ============
+        const appState = {
+            userName: "Adebiyi Oluwajuwuralo Rhoda Aduragbemi",
+            aiNameUsage: 0,
+            maxNameUsage: 3,
+            giftSelected: false,
+            selectedGift: null,
+            musicPlaying: false,
+            currentVolume: 0.7,
+            currentGame: null,
+            currentStory: null,
+            isMobile: window.innerWidth <= 768,
+            voicesLoaded: false,
+            aiVoice: null,
+            currentSection: 'home',
+            treeDecorations: [],
+            openedAdventDays: new Set()
+        };
+
+        // ============ DOM ELEMENTS ============
+        const elements = {
+            // Music Controls
+            playBtn: document.getElementById('playBtn'),
+            pauseBtn: document.getElementById('pauseBtn'),
+            volumeSlider: document.getElementById('volumeSlider'),
+            volumeValue: document.getElementById('volumeValue'),
+            musicControls: document.getElementById('musicControls'),
+            nowPlaying: document.getElementById('nowPlaying'),
+            mobilePlayBtn: document.getElementById('mobilePlayBtn'),
+            mobilePauseBtn: document.getElementById('mobilePauseBtn'),
+            
+            // AI Status
+            aiStatus: document.getElementById('aiStatus'),
+            aiStatusText: document.getElementById('aiStatusText'),
+            
+            // Audio Elements
+            backgroundMusic: document.getElementById('backgroundMusic'),
+            backupMusic: document.getElementById('backupMusic'),
+            
+            // Navigation
+            hamburgerMenu: document.getElementById('hamburgerMenu'),
+            mobileNav: document.getElementById('mobileNav'),
+            navItems: document.querySelectorAll('.nav-item'),
+            mobileNavItems: document.querySelectorAll('.mobile-nav-item'),
+            contentSections: document.querySelectorAll('.content-section'),
+            
+            // Buttons
+            startExperience: document.getElementById('startExperience'),
+            closingMessageBtn: document.getElementById('closingMessageBtn'),
+            
+            // Modals
+            giftModal: document.getElementById('giftModal'),
+            giftModalContent: document.getElementById('giftModalContent'),
+            closeGiftModal: document.getElementById('closeGiftModal'),
+            gameModal: document.getElementById('gameModal'),
+            gameModalContent: document.getElementById('gameModalContent'),
+            closeGameModal: document.getElementById('closeGameModal'),
+            
+            // Snow Container
+            snowContainer: document.getElementById('snowContainer'),
+            
+            // New Features
+            chatToggle: document.getElementById('chatToggle'),
+            aiChatContainer: document.getElementById('aiChatContainer'),
+            chatMessages: document.getElementById('chatMessages'),
+            chatInput: document.getElementById('chatInput'),
+            
+            // Countdown Elements
+            days: document.getElementById('days'),
+            hours: document.getElementById('hours'),
+            minutes: document.getElementById('minutes'),
+            seconds: document.getElementById('seconds'),
+            
+            // Weather Elements
+            weatherDescription: document.getElementById('weatherDescription'),
+            temperature: document.getElementById('temperature'),
+            windSpeed: document.getElementById('windSpeed'),
+            snowChance: document.getElementById('snowChance'),
+            
+            // Advent Calendar
+            adventCalendar: document.getElementById('adventCalendar'),
+            
+            // Photo Booth
+            photoFrame: document.getElementById('photoFrame'),
+            christmasPhoto: document.getElementById('christmasPhoto')
+        };
+
+        // ============ CHRISTMAS GIFTS CONTENT ============
+        const gifts = {
+            1: {
+                title: "🎁 Gift of Blessings",
+                icon: "fas fa-star",
+                content: `
+                    <div style="text-align: center; padding: 20px;">
+                        <i class="fas fa-star" style="font-size: 5rem; color: var(--gold); margin-bottom: 20px; display: block;"></i>
+                        <h3 style="color: var(--dark-green); margin-bottom: 20px; font-family: 'Crimson Text', serif;">Christmas Blessings for You</h3>
+                        
+                        <div style="background: var(--mint-green); padding: 25px; border-radius: 15px; margin-bottom: 25px;">
+                            <h4 style="color: var(--dark-green); margin-bottom: 20px;">🎄 Special Christmas Blessings 🎄</h4>
+                            <div style="display: grid; gap: 15px;">
+                                <div style="display: flex; align-items: center; gap: 15px; padding: 15px; background: white; border-radius: 12px;">
+                                    <i class="fas fa-heart" style="color: var(--red); font-size: 1.5rem;"></i>
+                                    <div style="text-align: left;">
+                                        <div style="font-weight: 600; color: var(--dark-green);">Joyful Heart</div>
+                                        <div style="color: #666;">May your heart overflow with Christmas joy</div>
+                                    </div>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 15px; padding: 15px; background: white; border-radius: 12px;">
+                                    <i class="fas fa-peace" style="color: var(--christmas-green); font-size: 1.5rem;"></i>
+                                    <div style="text-align: left;">
+                                        <div style="font-weight: 600; color: var(--dark-green);">Divine Peace</div>
+                                        <div style="color: #666;">May the peace of Christ reign in your life</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button onclick="speakBlessings()" style="width: 100%; padding: 18px; background: linear-gradient(135deg, var(--christmas-green), var(--light-green)); color: white; border: none; border-radius: 12px; font-size: 1.1rem; cursor: pointer;">
+                            <i class="fas fa-volume-up"></i> Hear Your Blessings
+                        </button>
+                    </div>
+                `
+            },
+            2: {
+                title: "📖 Gift of Scripture",
+                icon: "fas fa-book-bible",
+                content: `
+                    <div style="text-align: center; padding: 20px;">
+                        <i class="fas fa-book-bible" style="font-size: 5rem; color: var(--christmas-green); margin-bottom: 20px; display: block;"></i>
+                        <h3 style="color: var(--dark-green); margin-bottom: 20px; font-family: 'Crimson Text', serif;">Christmas Scripture</h3>
+                        
+                        <div style="background: #f8fff8; padding: 25px; border-radius: 15px; border: 2px solid var(--christmas-green); margin-bottom: 25px;">
+                            <h4 style="color: var(--dark-green); margin-bottom: 15px;">Luke 2:10-11</h4>
+                            <p style="font-size: 1.2rem; color: var(--dark-green); font-style: italic; line-height: 1.6;">
+                                "But the angel said to them, 'Do not be afraid. I bring you good news that will cause great joy for all the people. Today in the town of David a Savior has been born to you; he is the Messiah, the Lord.'"
+                            </p>
+                        </div>
+                        
+                        <button onclick="speakChristmasScripture()" style="width: 100%; padding: 18px; background: linear-gradient(135deg, var(--christmas-green), var(--light-green)); color: white; border: none; border-radius: 12px; font-size: 1.1rem; cursor: pointer;">
+                            <i class="fas fa-volume-up"></i> Hear Christmas Scripture
+                        </button>
+                    </div>
+                `
+            },
+            3: {
+                title: "🎮 Gift of Joy",
+                icon: "fas fa-gamepad",
+                content: `
+                    <div style="text-align: center; padding: 20px;">
+                        <i class="fas fa-gamepad" style="font-size: 5rem; color: var(--red); margin-bottom: 20px; display: block;"></i>
+                        <h3 style="color: var(--dark-green); margin-bottom: 20px; font-family: 'Crimson Text', serif;">Christmas Game Unlocked!</h3>
+                        
+                        <div style="background: #fff8e1; padding: 25px; border-radius: 15px; border: 2px solid var(--gold); margin-bottom: 25px;">
+                            <h4 style="color: var(--dark-green); margin-bottom: 15px;">🎯 Christmas Memory Challenge 🎯</h4>
+                            <p style="color: #666; line-height: 1.6;">
+                                Test your memory with this festive matching game! Find all the pairs of Christmas symbols.
+                            </p>
+                        </div>
+                        
+                        <button onclick="startMemoryGame()" style="width: 100%; padding: 18px; background: linear-gradient(135deg, #FF6B6B, #FF8E53); color: white; border: none; border-radius: 12px; font-size: 1.1rem; cursor: pointer;">
+                            <i class="fas fa-play"></i> Play Memory Game
+                        </button>
+                    </div>
+                `
+            }
+        };
+
+        // ============ QUICK AI VOICE SETUP ============
+        function initializeAIVoice() {
+            if (!('speechSynthesis' in window)) {
+                console.log("Speech synthesis not supported");
+                updateAIStatus("Voice Not Supported");
+                return false;
+            }
+            
+            // Force voice loading
+            speechSynthesis.getVoices();
+            
+            // Set a timeout to ensure voices are loaded
+            setTimeout(() => {
+                const voices = speechSynthesis.getVoices();
+                if (voices.length > 0) {
+                    // Try to find a good voice
+                    const preferredVoices = ['Google UK English Female', 'Microsoft Zira', 'Samantha', 'Karen'];
+                    for (let voiceName of preferredVoices) {
+                        const voice = voices.find(v => v.name.includes(voiceName));
+                        if (voice) {
+                            appState.aiVoice = voice;
+                            updateAIStatus("AI Ready");
+                            console.log("AI Voice loaded:", voice.name);
+                            return true;
+                        }
+                    }
+                    
+                    // Fallback to first available English voice
+                    const englishVoice = voices.find(v => v.lang.includes('en')) || voices[0];
+                    appState.aiVoice = englishVoice;
+                    updateAIStatus("AI Ready");
+                    console.log("AI Voice loaded (fallback):", englishVoice?.name);
+                    return true;
+                }
+                return false;
+            }, 1000);
+            
+            return false;
+        }
+
+        function updateAIStatus(text) {
+            if (elements.aiStatusText) {
+                elements.aiStatusText.textContent = text;
+            }
+        }
+
+        // ============ AI SPEECH FUNCTION (QUICK AND RELIABLE) ============
+        function speakAI(text, important = false) {
+            // Cancel any ongoing speech immediately
+            speechSynthesis.cancel();
+            
+            // Update status immediately
+            updateAIStatus("AI Speaking...");
+            
+            // Save current music volume
+            const originalVolume = appState.currentVolume;
+            
+            // Lower music volume for speech
+            if (appState.musicPlaying) {
+                elements.backgroundMusic.volume = originalVolume * 0.3;
+            }
+            
+            // Create speech with minimal delay
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Basic settings for quick speech
+            utterance.rate = 0.9;
+            utterance.pitch = 1.0;
+            utterance.volume = 1;
+            
+            // Use available voice
+            if (appState.aiVoice) {
+                utterance.voice = appState.aiVoice;
+            }
+            
+            // Event handlers
+            utterance.onstart = () => {
+                if (important) {
+                    createSparkleEffect();
+                }
+            };
+            
+            utterance.onend = () => {
+                // Restore music volume
+                if (appState.musicPlaying) {
+                    elements.backgroundMusic.volume = originalVolume;
+                }
+                updateAIStatus("AI Ready");
+            };
+            
+            utterance.onerror = () => {
+                if (appState.musicPlaying) {
+                    elements.backgroundMusic.volume = originalVolume;
+                }
+                updateAIStatus("AI Ready");
+                console.log("Speech synthesis error");
+            };
+            
+            // Speak immediately with minimal delay
+            setTimeout(() => {
+                speechSynthesis.speak(utterance);
+            }, 50);
+            
+            return true;
+        }
+
+        // ============ MUSIC SYSTEM WITH GUARANTEED PLAYBACK ============
+        function setupMusic() {
+            // Set initial volume
+            elements.backgroundMusic.volume = appState.currentVolume;
+            elements.backupMusic.volume = appState.currentVolume;
+            
+            // Play button
+            elements.playBtn.addEventListener('click', playMusic);
+            if (elements.mobilePlayBtn) {
+                elements.mobilePlayBtn.addEventListener('click', playMusic);
+            }
+            
+            // Pause button
+            elements.pauseBtn.addEventListener('click', pauseMusic);
+            if (elements.mobilePauseBtn) {
+                elements.mobilePauseBtn.addEventListener('click', pauseMusic);
+            }
+            
+            // Volume slider
+            elements.volumeSlider.addEventListener('input', (e) => {
+                const volume = e.target.value / 100;
+                appState.currentVolume = volume;
+                elements.backgroundMusic.volume = volume;
+                elements.backupMusic.volume = volume;
+                elements.volumeValue.textContent = `${e.target.value}%`;
+            });
+            
+            // User interaction to start music (required by browsers)
+            let musicStarted = false;
+            
+            const startMusicOnInteraction = () => {
+                if (!musicStarted) {
+                    playMusic();
+                    musicStarted = true;
+                    // Remove event listeners after first successful play
+                    document.removeEventListener('click', startMusicOnInteraction);
+                    document.removeEventListener('touchstart', startMusicOnInteraction);
+                }
+            };
+            
+            document.addEventListener('click', startMusicOnInteraction);
+            document.addEventListener('touchstart', startMusicOnInteraction);
+            
+            // Try to autoplay after a short delay
+            setTimeout(() => {
+                if (!musicStarted) {
+                    playMusic().catch(() => {
+                        console.log("Autoplay prevented, waiting for user interaction");
+                    });
+                }
+            }, 2000);
+        }
+
+        function playMusic() {
+            return new Promise((resolve) => {
+                // Try main music first
+                elements.backgroundMusic.play().then(() => {
+                    appState.musicPlaying = true;
+                    updateAIStatus("Music Playing");
+                    console.log("Christmas music playing!");
+                    resolve(true);
+                }).catch(error => {
+                    console.log("Main music failed, trying backup...", error);
+                    // Try backup music
+                    elements.backupMusic.play().then(() => {
+                        appState.musicPlaying = true;
+                        updateAIStatus("Music Playing");
+                        console.log("Backup Christmas music playing!");
+                        resolve(true);
+                    }).catch(error2 => {
+                        console.log("All music failed:", error2);
+                        appState.musicPlaying = false;
+                        updateAIStatus("Click to play music");
+                        // Show instruction to user
+                        speakAI("Please click the play button to start Christmas music.");
+                        resolve(false);
+                    });
+                });
+            });
+        }
+
+        function pauseMusic() {
+            elements.backgroundMusic.pause();
+            elements.backupMusic.pause();
+            appState.musicPlaying = false;
+            updateAIStatus("Music Paused");
+        }
+
+        // ============ HAMBURGER MENU FOR MOBILE ============
+        function setupMobileNavigation() {
+            if (appState.isMobile) {
+                // Hide desktop nav on mobile
+                document.querySelector('.nav-bar').style.display = 'none';
+                
+                // Show hamburger menu
+                elements.hamburgerMenu.style.display = 'flex';
+            }
+            
+            // Toggle mobile menu
+            elements.hamburgerMenu.addEventListener('click', toggleMobileMenu);
+            
+            // Close mobile menu when clicking outside
+            document.addEventListener('click', (e) => {
+                if (appState.isMobile && 
+                    !elements.hamburgerMenu.contains(e.target) && 
+                    !elements.mobileNav.contains(e.target)) {
+                    closeMobileMenu();
+                }
+            });
+            
+            // Mobile navigation items
+            elements.mobileNavItems.forEach(item => {
+                item.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const section = item.dataset.section;
+                    navigateToSection(section);
+                    closeMobileMenu();
+                });
+            });
+        }
+
+        function toggleMobileMenu() {
+            elements.hamburgerMenu.classList.toggle('active');
+            elements.mobileNav.classList.toggle('active');
+        }
+
+        function closeMobileMenu() {
+            elements.hamburgerMenu.classList.remove('active');
+            elements.mobileNav.classList.remove('active');
+        }
+
+        // ============ NAVIGATION WITH AI VOICE ============
+        function setupNavigation() {
+            // Desktop navigation
+            elements.navItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    const section = item.dataset.section;
+                    navigateToSection(section);
+                });
+            });
+        }
+
+        function navigateToSection(section) {
+            const oldSection = appState.currentSection;
+            appState.currentSection = section;
+            
+            // Update active nav items
+            elements.navItems.forEach(nav => nav.classList.remove('active'));
+            elements.mobileNavItems.forEach(nav => nav.classList.remove('active'));
+            
+            // Update content sections
+            elements.contentSections.forEach(sec => {
+                sec.classList.remove('active');
+                if (sec.id === section) {
+                    sec.classList.add('active');
+                }
+            });
+            
+            // Set active nav
+            document.querySelector(`.nav-item[data-section="${section}"]`)?.classList.add('active');
+            document.querySelector(`.mobile-nav-item[data-section="${section}"]`)?.classList.add('active');
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            
+            // AI speaks for each section change
+            setTimeout(() => {
+                speakForSection(section, oldSection);
+            }, 300);
+        }
+
+        function speakForSection(newSection, oldSection) {
+            const sectionMessages = {
+                'home': "Welcome to your Christmas journey! Explore the gifts, games, and stories prepared just for you.",
+                'gifts': "Choose a special Christmas gift! You can only select one, so choose wisely. Each gift contains unique blessings.",
+                'games': "Time for some Christmas fun! Try our festive games and enjoy the holiday spirit.",
+                'stories': "Listen to the beautiful Christmas story. The AI will narrate the timeless tale of Jesus' birth.",
+                'features': "Welcome to the Christmas Experience Hub! Here you'll find countdowns, virtual trees, weather, recipes, and much more to enhance your Christmas celebration.",
+                'about': "Learn more about the meaning of Christmas and the carols featured in this experience."
+            };
+            
+            if (sectionMessages[newSection]) {
+                speakAI(sectionMessages[newSection]);
+            }
+        }
+
+        // ============ SNOW EFFECT ============
+        function createSnowflakes() {
+            for (let i = 0; i < 50; i++) {
+                const snowflake = document.createElement('div');
+                snowflake.className = 'snowflake';
+                snowflake.style.left = `${Math.random() * 100}%`;
+                snowflake.style.animationDuration = `${Math.random() * 8 + 5}s`;
+                snowflake.style.animationDelay = `${Math.random() * 5}s`;
+                elements.snowContainer.appendChild(snowflake);
+            }
+        }
+
+        // ============ CHRISTMAS COUNTDOWN TIMER ============
+        function startCountdown() {
+            function updateCountdown() {
+                const now = new Date();
+                const currentYear = now.getFullYear();
+                let christmas = new Date(currentYear, 11, 25); // December 25
+                
+                // If Christmas has passed this year, use next year
+                if (now > christmas) {
+                    christmas = new Date(currentYear + 1, 11, 25);
+                }
+                
+                const diff = christmas - now;
+                
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+                
+                if (elements.days) elements.days.textContent = days.toString().padStart(2, '0');
+                if (elements.hours) elements.hours.textContent = hours.toString().padStart(2, '0');
+                if (elements.minutes) elements.minutes.textContent = minutes.toString().padStart(2, '0');
+                if (elements.seconds) elements.seconds.textContent = seconds.toString().padStart(2, '0');
+                
+                // Update weather based on countdown
+                updateChristmasWeather(days);
+            }
+            
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+        }
+
+        // ============ VIRTUAL CHRISTMAS TREE ============
+        function initializeTreeCanvas() {
+            const canvas = document.getElementById('treeDrawing');
+            if (!canvas) return;
+            
+            const container = canvas.parentElement;
+            canvas.width = container.clientWidth;
+            canvas.height = container.clientHeight;
+            
+            drawTree();
+        }
+
+        function drawTree() {
+            const canvas = document.getElementById('treeDrawing');
+            if (!canvas) return;
+            
+            const ctx = canvas.getContext('2d');
+            
+            // Clear canvas
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            // Draw tree background
+            ctx.fillStyle = '#0f2919';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            
+            // Draw tree (triangle)
+            ctx.fillStyle = '#0A7C36';
+            ctx.beginPath();
+            ctx.moveTo(canvas.width / 2, 50);
+            ctx.lineTo(canvas.width / 2 - 150, canvas.height - 50);
+            ctx.lineTo(canvas.width / 2 + 150, canvas.height - 50);
+            ctx.closePath();
+            ctx.fill();
+            
+            // Draw trunk
+            ctx.fillStyle = '#8B4513';
+            ctx.fillRect(canvas.width / 2 - 20, canvas.height - 50, 40, 50);
+            
+            // Draw decorations
+            appState.treeDecorations.forEach(deco => {
+                ctx.fillStyle = deco.color;
+                
+                if (deco.type === 'ball') {
+                    ctx.beginPath();
+                    ctx.arc(deco.x, deco.y, 15, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.strokeStyle = '#FFD700';
+                    ctx.lineWidth = 2;
+                    ctx.stroke();
+                } else if (deco.type === 'star') {
+                    drawStar(ctx, deco.x, deco.y, 20, 5, 0.5);
+                } else if (deco.type === 'light') {
+                    ctx.beginPath();
+                    ctx.arc(deco.x, deco.y, 10, 0, Math.PI * 2);
+                    ctx.fill();
+                    
+                    // Light glow
+                    ctx.shadowColor = deco.color;
+                    ctx.shadowBlur = 15;
+                    ctx.fill();
+                    ctx.shadowBlur = 0;
+                }
+            });
+        }
+
+        function drawStar(ctx, x, y, radius, spikes, inset) {
+            ctx.save();
+            ctx.beginPath();
+            ctx.translate(x, y);
+            ctx.moveTo(0, 0 - radius);
+            
+            for (let i = 0; i < spikes; i++) {
+                ctx.rotate(Math.PI / spikes);
+                ctx.lineTo(0, 0 - (radius * inset));
+                ctx.rotate(Math.PI / spikes);
+                ctx.lineTo(0, 0 - radius);
+            }
+            
+            ctx.closePath();
+            ctx.fillStyle = '#FFD700';
+            ctx.fill();
+            ctx.restore();
+        }
+
+        function addOrnament(type) {
+            const canvas = document.getElementById('treeDrawing');
+            if (!canvas) return;
+            
+            const colors = ['#FF6B6B', '#4ECDC4', '#FFD166', '#118AB2', '#EF476F'];
+            const color = colors[Math.floor(Math.random() * colors.length)];
+            
+            // Ensure ornaments stay on tree
+            const x = Math.random() * (canvas.width - 100) + 50;
+            const y = Math.random() * (canvas.height - 150) + 50;
+            
+            const decoration = {
+                type: type,
+                color: color,
+                x: x,
+                y: y
+            };
+            
+            appState.treeDecorations.push(decoration);
+            drawTree();
+            speakAI(`Added a beautiful ${type} ornament to your Christmas tree!`);
+        }
+
+        function clearTree() {
+            appState.treeDecorations = [];
+            drawTree();
+            speakAI("Christmas tree cleared! Ready for new decorations.");
+        }
+
+        // ============ CHRISTMAS WEATHER ============
+        function updateChristmasWeather(daysUntilChristmas) {
+            const weatherConditions = [
+                { icon: 'fa-snowflake', desc: 'Snowy & Magical', temp: '-2°C', wind: '12 km/h', snow: '85%' },
+                { icon: 'fa-cloud-moon', desc: 'Clear Starry Night', temp: '-5°C', wind: '8 km/h', snow: '10%' },
+                { icon: 'fa-cloud-showers-heavy', desc: 'Cozy Rainy Evening', temp: '3°C', wind: '15 km/h', snow: '30%' },
+                { icon: 'fa-sun', desc: 'Crisp Sunny Day', temp: '1°C', wind: '10 km/h', snow: '5%' },
+                { icon: 'fa-wind', desc: 'Brisk Windy Day', temp: '-3°C', wind: '25 km/h', snow: '60%' }
+            ];
+            
+            // Change weather based on countdown progress
+            const weatherIndex = daysUntilChristmas % weatherConditions.length;
+            const weather = weatherConditions[weatherIndex];
+            
+            if (elements.weatherDescription) elements.weatherDescription.textContent = weather.desc;
+            if (elements.temperature) elements.temperature.textContent = weather.temp;
+            if (elements.windSpeed) elements.windSpeed.textContent = weather.wind;
+            if (elements.snowChance) elements.snowChance.textContent = weather.snow;
+            
+            // Update icon
+            const iconElement = document.querySelector('.weather-icon i');
+            if (iconElement) {
+                iconElement.className = `fas ${weather.icon}`;
+            }
+        }
+
+        // ============ ADVENT CALENDAR ============
+        function createAdventCalendar() {
+            const calendar = document.getElementById('adventCalendar');
+            if (!calendar) return;
+            
+            calendar.innerHTML = '';
+            
+            const today = new Date();
+            const currentDay = Math.min(today.getDate(), 24); // Cap at 24
+            
+            for (let day = 1; day <= 24; day++) {
+                const dayElement = document.createElement('div');
+                dayElement.className = 'advent-day';
+                dayElement.textContent = day;
+                dayElement.dataset.day = day;
+                
+                // Check if day has passed or is today
+                if (day <= currentDay || appState.openedAdventDays.has(day)) {
+                    dayElement.classList.add('opened');
+                }
+                
+                dayElement.onclick = () => openAdventDay(day, dayElement);
+                calendar.appendChild(dayElement);
+            }
+        }
+
+        function openAdventDay(day, element) {
+            if (appState.openedAdventDays.has(day)) return;
+            
+            appState.openedAdventDays.add(day);
+            element.classList.add('opened');
+            
+            const surprises = [
+                "A Christmas cookie recipe!",
+                "A festive joke! Why does Santa have three gardens? So he can 'ho-ho-ho'!",
+                "A beautiful Christmas carol! 🎵 Silent night, holy night... 🎵",
+                "A fun fact about Christmas! The first Christmas was celebrated in the 4th century.",
+                "A holiday blessing! May your Christmas be filled with joy and peace.",
+                "A virtual candy cane! Enjoy the sweet taste of Christmas.",
+                "A Christmas story excerpt! 'Twas the night before Christmas...",
+                "A seasonal greeting! Merry Christmas from day " + day + "!"
+            ];
+            
+            const surprise = surprises[(day - 1) % surprises.length];
+            speakAI(`Day ${day}: You found ${surprise}`);
+            
+            // Show modal with surprise
+            showAdventSurprise(day, surprise);
+        }
+
+        function showAdventSurprise(day, surprise) {
+            const dayContents = {
+                1: "<p>🎄 The first day of Advent marks the beginning of the Christmas season!</p>",
+                24: "<p>🌟 Christmas Eve! Tomorrow is the big day!</p>",
+                25: "<p>🎅 Merry Christmas! The celebration begins!</p>"
+            };
+            
+            const modalContent = `
+                <div style="text-align: center; padding: 20px;">
+                    <h3 style="color: var(--dark-green);">🎁 Day ${day} Surprise 🎁</h3>
+                    <p style="font-size: 1.2rem; color: #666; margin: 20px 0;">${surprise}</p>
+                    ${dayContents[day] || `<p>Day ${day} brings special Christmas joy!</p>`}
+                    <button onclick="speakAI('Merry Christmas from day ${day}!')" 
+                            style="margin-top: 20px; padding: 12px 30px; background: var(--christmas-green); color: white; border: none; border-radius: 10px;">
+                        Celebrate This Day!
+                    </button>
+                </div>
+            `;
+            
+            elements.giftModalContent.innerHTML = modalContent;
+            elements.giftModal.style.display = 'flex';
+        }
+
+        // ============ AI CHAT ASSISTANT ============
+        function toggleChat() {
+            const chatContainer = elements.aiChatContainer;
+            const isVisible = chatContainer.style.display === 'flex';
+            
+            chatContainer.style.display = isVisible ? 'none' : 'flex';
+            
+            if (!isVisible) {
+                // Auto-scroll to bottom
+                setTimeout(() => {
+                    const messages = elements.chatMessages;
+                    messages.scrollTop = messages.scrollHeight;
+                }, 100);
+            }
+        }
+
+        function handleChatInput(event) {
+            if (event.key === 'Enter') {
+                sendChatMessage();
+            }
+        }
+
+        function sendChatMessage() {
+            const input = elements.chatInput;
+            const message = input.value.trim();
+            
+            if (!message) return;
+            
+            // Add user message
+            addChatMessage(message, 'user');
+            input.value = '';
+            
+            // Process and get AI response
+            setTimeout(() => {
+                const aiResponse = getAIResponse(message);
+                addChatMessage(aiResponse, 'ai');
+                speakAI(aiResponse);
+            }, 500);
+        }
+
+        function addChatMessage(message, sender) {
+            const messages = elements.chatMessages;
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `chat-message message-${sender}`;
+            messageDiv.textContent = message;
+            messages.appendChild(messageDiv);
+            
+            // Scroll to bottom
+            messages.scrollTop = messages.scrollHeight;
+        }
+
+        function getAIResponse(message) {
+            const lowerMessage = message.toLowerCase();
+            
+            const responses = {
+                'hello': `Hello ${appState.userName}! Merry Christmas! How can I help you celebrate today?`,
+                'merry christmas': `Merry Christmas to you too, ${appState.userName}! May your day be filled with joy and peace.`,
+                'what is christmas': "Christmas celebrates the birth of Jesus Christ. It's a time of love, giving, and family gatherings.",
+                'tell me a story': "Once upon a Christmas Eve, in a little town blanketed in snow, a special miracle was about to happen...",
+                'sing a carol': "🎶 Silent night, holy night, all is calm, all is bright... 🎶",
+                'joke': "Why does Santa have three gardens? So he can 'ho-ho-ho'!",
+                'weather': "The Christmas weather is snowy and magical today! Perfect for cozy celebrations.",
+                'help': "I can tell you stories, sing carols, share recipes, play games, and help you explore all the Christmas features!"
+            };
+            
+            // Find matching response
+            for (const [key, response] of Object.entries(responses)) {
+                if (lowerMessage.includes(key)) {
+                    return response;
+                }
+            }
+            
+            // Default responses
+            const defaultResponses = [
+                "That's wonderful! Christmas is such a magical time.",
+                "I love talking about Christmas! What's your favorite holiday tradition?",
+                "The Christmas spirit is all around us!",
+                "Would you like to hear a Christmas story or sing a carol together?"
+            ];
+            
+            return defaultResponses[Math.floor(Math.random() * defaultResponses.length)];
+        }
+
+        // ============ CHRISTMAS PHOTO BOOTH ============
+        function changePhoto(theme) {
+            const themes = {
+                snowman: { border: '#4ECDC4', emoji: '⛄' },
+                santa: { border: '#FF6B6B', emoji: '🎅' },
+                reindeer: { border: '#8B4513', emoji: '🦌' },
+                angel: { border: '#FFD166', emoji: '👼' },
+                tree: { border: '#0A7C36', emoji: '🎄' }
+            };
+            
+            const themeData = themes[theme] || { border: '#D4AF37', emoji: '🎄' };
+            
+            elements.photoFrame.style.borderColor = themeData.border;
+            
+            // Update photo display (in a real app, this would change actual images)
+            const svg = `<svg width="300" height="400" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="#f0f8f0"/>
+                <text x="50%" y="50%" font-family="Arial" font-size="24" text-anchor="middle" fill="${themeData.border}">
+                    ${themeData.emoji} Christmas Photo ${themeData.emoji}
+                </text>
+            </svg>`;
+            elements.christmasPhoto.src = 'data:image/svg+xml;base64,' + btoa(svg);
+            
+            speakAI(`Changed to ${theme} Christmas theme!`);
+        }
+
+        function takePhoto() {
+            speakAI("Say cheese! 📸 Your Christmas photo has been captured! Imagine sharing this with friends and family.");
+            createConfetti();
+            
+            // In a real app, this would capture canvas or use camera API
+            alert("📸 Christmas photo captured! (In a real application, this would save your photo)");
+        }
+
+        // ============ CHRISTMAS MARKET ============
+        function orderItem(item) {
+            const messages = {
+                'Hot Cocoa': `You ordered a delicious hot cocoa! ${appState.userName}, imagine the warm chocolate with marshmallows...`,
+                'Candy Cane': `A sweet candy cane coming right up! The perfect Christmas treat.`,
+                'Gift Wrapping': `Your gift will be beautifully wrapped with Christmas paper and ribbons!`
+            };
+            
+            speakAI(messages[item] || `Thank you for ordering ${item}!`);
+            
+            // Show order confirmation
+            showOrderConfirmation(item);
+        }
+
+        function showOrderConfirmation(item) {
+            const modalContent = `
+                <div style="text-align: center; padding: 20px;">
+                    <i class="fas fa-check-circle" style="font-size: 4rem; color: var(--christmas-green); margin-bottom: 20px;"></i>
+                    <h3 style="color: var(--dark-green);">Order Confirmed!</h3>
+                    <p style="font-size: 1.2rem; color: #666; margin: 20px 0;">
+                        Your ${item} has been added to your virtual Christmas basket!
+                    </p>
+                    <p style="color: var(--dark-green); font-style: italic;">
+                        Imagine the Christmas joy this brings!
+                    </p>
+                </div>
+            `;
+            
+            elements.giftModalContent.innerHTML = modalContent;
+            elements.giftModal.style.display = 'flex';
+        }
+
+        // ============ INITIALIZATION ============
+        function init() {
+            createSnowflakes();
+            
+            // Initialize AI voice
+            initializeAIVoice();
+            
+            // Setup all systems
+            setupEventListeners();
+            setupNavigation();
+            setupMobileNavigation();
+            setupMusic();
+            
+            // Initialize new features
+            initializeAdditionalFeatures();
+            
+            // Welcome message after short delay
+            setTimeout(() => {
+                if (appState.aiNameUsage < appState.maxNameUsage) {
+                    speakAI(`Merry Christmas, ${appState.userName}! Welcome to your personalized Christmas experience.`);
+                    appState.aiNameUsage++;
+                }
+                createConfetti();
+                
+                // Start music after welcome message
+                setTimeout(() => {
+                    playMusic();
+                }, 1000);
+            }, 1000);
+        }
+
+        // ============ ADDITIONAL FEATURES INITIALIZATION ============
+        function initializeAdditionalFeatures() {
+            // Start countdown
+            startCountdown();
+            
+            // Create advent calendar
+            createAdventCalendar();
+            
+            // Initialize tree canvas
+            setTimeout(() => {
+                initializeTreeCanvas();
+            }, 500);
+            
+            // Handle window resize for canvas
+            window.addEventListener('resize', () => {
+                setTimeout(() => {
+                    initializeTreeCanvas();
+                }, 100);
+            });
+        }
+
+        // ============ EVENT LISTENERS ============
+        function setupEventListeners() {
+            // Start Experience
+            elements.startExperience.addEventListener('click', () => {
+                navigateToSection('gifts');
+                speakAI("Let's begin your Christmas journey! Please select one of the beautifully wrapped gifts.");
+            });
+
+            // Gift Selection
+            document.querySelectorAll('.open-gift-btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    if (appState.giftSelected) {
+                        speakAI("You've already chosen a gift for this session. Please enjoy your selected gift.");
+                        return;
+                    }
+                    
+                    const giftId = btn.dataset.gift;
+                    openGift(giftId);
+                });
+            });
+
+            // Gift Cards
+            document.querySelectorAll('.gift-card').forEach(card => {
+                card.addEventListener('click', (e) => {
+                    if (appState.giftSelected || card.classList.contains('locked')) return;
+                    
+                    const giftId = card.dataset.gift;
+                    openGift(giftId);
+                });
+            });
+
+            // Close Modals
+            elements.closeGiftModal.addEventListener('click', () => {
+                elements.giftModal.style.display = 'none';
+            });
+            
+            elements.closeGameModal.addEventListener('click', () => {
+                elements.gameModal.style.display = 'none';
+            });
+
+            // Closing Message
+            elements.closingMessageBtn.addEventListener('click', () => {
+                if (appState.aiNameUsage < appState.maxNameUsage) {
+                    speakAI(`I hope this brought you joy today, ${appState.userName}. Merry Christmas.`);
+                    appState.aiNameUsage++;
+                } else {
+                    speakAI("I hope this brought you joy today. Merry Christmas.");
+                }
+                createConfetti();
+            });
+
+            // Close modals when clicking outside
+            window.addEventListener('click', (e) => {
+                if (e.target === elements.giftModal) {
+                    elements.giftModal.style.display = 'none';
+                }
+                if (e.target === elements.gameModal) {
+                    elements.gameModal.style.display = 'none';
+                }
+            });
+        }
+
+        // ============ GIFT FUNCTIONS ============
+        function openGift(giftId) {
+            if (appState.giftSelected) return;
+            
+            appState.giftSelected = true;
+            appState.selectedGift = giftId;
+            
+            // Visual feedback
+            const selectedCard = document.querySelector(`.gift-card[data-gift="${giftId}"]`);
+            selectedCard.style.transform = 'scale(1.05)';
+            
+            // Lock other gifts
+            document.querySelectorAll('.gift-card').forEach(card => {
+                if (card.dataset.gift !== giftId) {
+                    card.classList.add('locked');
+                    card.querySelector('.open-gift-btn').disabled = true;
+                }
+            });
+            
+            // Show gift content
+            showGiftContent(giftId);
+            
+            // AI reaction
+            if (appState.aiNameUsage < appState.maxNameUsage) {
+                const reactions = [
+                    `You chose this one, ${appState.userName}`,
+                    `I think this gift suits you, ${appState.userName}`,
+                    `A wonderful choice, ${appState.userName}`
+                ];
+                const reaction = reactions[Math.floor(Math.random() * reactions.length)];
+                speakAI(reaction);
+                appState.aiNameUsage++;
+            } else {
+                speakAI("What a wonderful choice!");
+            }
+            
+            createConfetti();
+        }
+
+        function showGiftContent(giftId) {
+            const gift = gifts[giftId];
+            elements.giftModalContent.innerHTML = gift.content;
+            elements.giftModal.style.display = 'flex';
+        }
+
+        // ============ GAME FUNCTIONS ============
+        function startGame(gameType) {
+            let gameHTML = '';
+            
+            switch(gameType) {
+                case 'quiz':
+                    gameHTML = createQuizGame();
+                    break;
+                case 'memory':
+                    gameHTML = createMemoryGame();
+                    break;
+                case 'puzzle':
+                    gameHTML = createPuzzleGame();
+                    break;
+            }
+            
+            elements.gameModalContent.innerHTML = gameHTML;
+            elements.gameModal.style.display = 'flex';
+            
+            speakAI(`Let's play the Christmas ${gameType} game! Have fun!`);
+        }
+
+        function startMemoryGame() {
+            startGame('memory');
+        }
+
+        // ============ STORY FUNCTIONS ============
+        function playStory(storyId) {
+            const stories = {
+                nativity: "The story of Jesus' birth in Bethlehem, where Mary gave birth to her firstborn son and placed him in a manger because there was no room in the inn.",
+                shepherds: "The story of shepherds in the field who saw angels announcing the birth of Jesus, and their journey to see the newborn king.",
+                wisemen: "The story of wise men from the east who followed a star to find baby Jesus and presented him with gifts of gold, frankincense, and myrrh."
+            };
+            
+            speakAI(stories[storyId]);
+        }
+
+        // ============ VOICE FUNCTIONS ============
+        function speakBlessings() {
+            const blessings = [
+                `May your heart be filled with Christmas joy, ${appState.userName}`,
+                `May peace reign in your life this season`,
+                `May hope shine brightly in your future`,
+                `May love surround you always`
+            ];
+            speakAI(blessings.join('. '));
+        }
+
+        function speakChristmasScripture() {
+            const scripture = "But the angel said to them, 'Do not be afraid. I bring you good news that will cause great joy for all the people. Today in the town of David a Savior has been born to you; he is the Messiah, the Lord.'";
+            speakAI(scripture);
+        }
+
+        // ============ VISUAL EFFECTS ============
+        function createConfetti() {
+            const confettiContainer = document.createElement('div');
+            confettiContainer.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                pointer-events: none;
+                z-index: 2000;
+            `;
+            
+            const colors = ['#0A7C36', '#2E8B57', '#D4AF37', '#B22222', '#FFFFFF'];
+            
+            for (let i = 0; i < 100; i++) {
+                const confetti = document.createElement('div');
+                confetti.style.cssText = `
+                    position: absolute;
+                    width: ${Math.random() * 10 + 5}px;
+                    height: ${Math.random() * 10 + 5}px;
+                    background: ${colors[Math.floor(Math.random() * colors.length)]};
+                    top: -20px;
+                    left: ${Math.random() * 100}%;
+                    border-radius: ${Math.random() > 0.5 ? '50%' : '0'};
+                    animation: fall ${Math.random() * 3 + 2}s linear forwards;
+                    opacity: ${Math.random() * 0.7 + 0.3};
+                `;
+                confettiContainer.appendChild(confetti);
+            }
+            
+            document.body.appendChild(confettiContainer);
+            
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes fall {
+                    to {
+                        transform: translateY(100vh) rotate(360deg);
+                        opacity: 0;
+                    }
+                }
+            `;
+            document.head.appendChild(style);
+            
+            setTimeout(() => {
+                confettiContainer.remove();
+                style.remove();
+            }, 3000);
+        }
+
+        function createSparkleEffect() {
+            const sparkle = document.createElement('div');
+            sparkle.innerHTML = '✨';
+            sparkle.style.cssText = `
+                position: fixed;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                font-size: 3rem;
+                z-index: 2000;
+                animation: sparkle 1s ease-out;
+            `;
+            
+            document.body.appendChild(sparkle);
+            
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes sparkle {
+                    0% { opacity: 0; transform: translate(-50%, -50%) scale(0.5); }
+                    50% { opacity: 1; transform: translate(-50%, -50%) scale(1.2); }
+                    100% { opacity: 0; transform: translate(-50%, -50%) scale(0.5); }
+                }
+            `;
+            document.head.appendChild(style);
+            
+            setTimeout(() => {
+                sparkle.remove();
+                style.remove();
+            }, 1000);
+        }
+
+        // ============ GAME CREATION FUNCTIONS ============
+        function createQuizGame() {
+            return `
+                <div style="padding: 20px;">
+                    <h3 style="color: var(--dark-green); text-align: center; margin-bottom: 25px;">🎄 Christmas Quiz 🎄</h3>
+                    <p style="text-align: center; color: #666; margin-bottom: 25px;">Test your Christmas knowledge with these questions!</p>
+                    
+                    <div id="quizContent" style="background: var(--mint-green); padding: 20px; border-radius: 15px;">
+                        <p style="font-weight: 600; color: var(--dark-green);">Question: In which town was Jesus born?</p>
+                        <button onclick="speakAI('Correct! Jesus was born in Bethlehem.')" style="width: 100%; padding: 12px; margin: 10px 0; background: white; border: 2px solid var(--mint-green); border-radius: 8px; text-align: left;">Bethlehem</button>
+                        <button onclick="speakAI('Not quite. Jesus was born in Bethlehem.')" style="width: 100%; padding: 12px; margin: 10px 0; background: white; border: 2px solid var(--mint-green); border-radius: 8px; text-align: left;">Nazareth</button>
+                        <button onclick="speakAI('Not quite. Jesus was born in Bethlehem.')" style="width: 100%; padding: 12px; margin: 10px 0; background: white; border: 2px solid var(--mint-green); border-radius: 8px; text-align: left;">Jerusalem</button>
+                    </div>
+                    
+                    <button onclick="speakAI('Great job on the Christmas quiz!')" style="width: 100%; padding: 15px; margin-top: 20px; background: var(--christmas-green); color: white; border: none; border-radius: 10px;">
+                        Complete Quiz
+                    </button>
+                </div>
+            `;
+        }
+
+        function createMemoryGame() {
+            return `
+                <div style="padding: 20px;">
+                    <h3 style="color: var(--dark-green); text-align: center; margin-bottom: 25px;">🎄 Memory Match 🎄</h3>
+                    <p style="text-align: center; color: #666; margin-bottom: 25px;">Match the Christmas symbols!</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 20px 0;">
+                        <div style="height: 80px; background: var(--christmas-green); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">🎄</div>
+                        <div style="height: 80px; background: var(--gold); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">⭐</div>
+                        <div style="height: 80px; background: var(--red); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">🎁</div>
+                    </div>
+                    
+                    <button onclick="speakAI('Great memory! You found all the matches!')" style="width: 100%; padding: 15px; background: var(--christmas-green); color: white; border: none; border-radius: 10px;">
+                        Play Again
+                    </button>
+                </div>
+            `;
+        }
+
+        function createPuzzleGame() {
+            return `
+                <div style="padding: 20px;">
+                    <h3 style="color: var(--dark-green); text-align: center; margin-bottom: 25px;">🎄 Christmas Puzzle 🎄</h3>
+                    <p style="text-align: center; color: #666; margin-bottom: 25px;">Arrange the Christmas scene!</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin: 20px auto; max-width: 300px;">
+                        <div style="height: 80px; background: linear-gradient(135deg, var(--christmas-green), var(--light-green)); border-radius: 5px;"></div>
+                        <div style="height: 80px; background: linear-gradient(135deg, var(--gold), #FFD700); border-radius: 5px;"></div>
+                        <div style="height: 80px; background: linear-gradient(135deg, var(--red), #FF6B6B); border-radius: 5px;"></div>
+                    </div>
+                    
+                    <button onclick="speakAI('Perfect! You completed the Christmas puzzle!')" style="width: 100%; padding: 15px; background: var(--christmas-green); color: white; border: none; border-radius: 10px;">
+                        Solve Puzzle
+                    </button>
+                </div>
+            `;
+        }
+
+        // ============ START APPLICATION ============
+        window.onload = init;
+        
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            appState.isMobile = window.innerWidth <= 768;
+            if (appState.isMobile) {
+                document.querySelector('.nav-bar').style.display = 'none';
+                elements.hamburgerMenu.style.display = 'flex';
+            } else {
+                document.querySelector('.nav-bar').style.display = 'block';
+                elements.hamburgerMenu.style.display = 'none';
+                closeMobileMenu();
+            }
+        });
+    </script>
+</body>
+</html>
